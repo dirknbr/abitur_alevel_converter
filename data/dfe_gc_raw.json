@@ -1,0 +1,657 @@
+{
+  "warnings": [],
+  "paging": {
+    "page": 1,
+    "pageSize": 1000,
+    "totalResults": 34,
+    "totalPages": 1
+  },
+  "results": [
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2025/2026"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "2tNlz": "lr2Cc",
+        "P82eb": "5R5Ed",
+        "NY7DC": "7V7AX"
+      },
+      "values": {
+        "mUH29": "2.93",
+        "hLpZy": "8832"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2025/2026"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "2tNlz": "lr2Cc",
+        "P82eb": "5R5Ed",
+        "NY7DC": "OvObC"
+      },
+      "values": {
+        "mUH29": "6.002",
+        "hLpZy": "18090"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2025/2026"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "2tNlz": "lr2Cc",
+        "P82eb": "5R5Ed",
+        "NY7DC": "dkdz0"
+      },
+      "values": {
+        "mUH29": "10.441",
+        "hLpZy": "31469"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2025/2026"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "2tNlz": "lr2Cc",
+        "P82eb": "5R5Ed",
+        "NY7DC": "9c9V4"
+      },
+      "values": {
+        "mUH29": "15.991",
+        "hLpZy": "48195"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2025/2026"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "2tNlz": "lr2Cc",
+        "P82eb": "5R5Ed",
+        "NY7DC": "o2onm"
+      },
+      "values": {
+        "mUH29": "22.131",
+        "hLpZy": "66700"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2025/2026"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "2tNlz": "lr2Cc",
+        "P82eb": "5R5Ed",
+        "NY7DC": "wBwZb"
+      },
+      "values": {
+        "mUH29": "29.167",
+        "hLpZy": "87908"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2025/2026"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "2tNlz": "lr2Cc",
+        "P82eb": "5R5Ed",
+        "NY7DC": "NONlD"
+      },
+      "values": {
+        "mUH29": "36.681",
+        "hLpZy": "110553"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2025/2026"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "2tNlz": "lr2Cc",
+        "P82eb": "5R5Ed",
+        "NY7DC": "PaPYe"
+      },
+      "values": {
+        "mUH29": "44.068",
+        "hLpZy": "132818"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2025/2026"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "2tNlz": "lr2Cc",
+        "P82eb": "5R5Ed",
+        "NY7DC": "262Pl"
+      },
+      "values": {
+        "mUH29": "51.03",
+        "hLpZy": "153799"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2025/2026"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "2tNlz": "lr2Cc",
+        "P82eb": "5R5Ed",
+        "NY7DC": "HTHHz"
+      },
+      "values": {
+        "mUH29": "57.489",
+        "hLpZy": "173267"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2025/2026"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "2tNlz": "lr2Cc",
+        "P82eb": "5R5Ed",
+        "NY7DC": "0h0dT"
+      },
+      "values": {
+        "mUH29": "63.388",
+        "hLpZy": "191047"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2025/2026"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "2tNlz": "lr2Cc",
+        "P82eb": "5R5Ed",
+        "NY7DC": "6G61r"
+      },
+      "values": {
+        "mUH29": "69.202",
+        "hLpZy": "208568"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2025/2026"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "2tNlz": "lr2Cc",
+        "P82eb": "5R5Ed",
+        "NY7DC": "L1LhW"
+      },
+      "values": {
+        "mUH29": "74.44",
+        "hLpZy": "224355"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2025/2026"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "2tNlz": "lr2Cc",
+        "P82eb": "5R5Ed",
+        "NY7DC": "iAix6"
+      },
+      "values": {
+        "mUH29": "79.12",
+        "hLpZy": "238460"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2025/2026"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "2tNlz": "lr2Cc",
+        "P82eb": "5R5Ed",
+        "NY7DC": "IpIAB"
+      },
+      "values": {
+        "mUH29": "83.037",
+        "hLpZy": "250268"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2025/2026"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "2tNlz": "lr2Cc",
+        "P82eb": "5R5Ed",
+        "NY7DC": "p9pHS"
+      },
+      "values": {
+        "mUH29": "86.289",
+        "hLpZy": "260069"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2025/2026"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "2tNlz": "lr2Cc",
+        "P82eb": "5R5Ed",
+        "NY7DC": "CpBBI"
+      },
+      "values": {
+        "mUH29": "z",
+        "hLpZy": "301392"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2024/2025"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "2tNlz": "lr2Cc",
+        "P82eb": "5R5Ed",
+        "NY7DC": "7V7AX"
+      },
+      "values": {
+        "mUH29": "3.012",
+        "hLpZy": "8853"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2024/2025"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "2tNlz": "lr2Cc",
+        "P82eb": "5R5Ed",
+        "NY7DC": "OvObC"
+      },
+      "values": {
+        "mUH29": "6.051",
+        "hLpZy": "17788"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2024/2025"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "2tNlz": "lr2Cc",
+        "P82eb": "5R5Ed",
+        "NY7DC": "dkdz0"
+      },
+      "values": {
+        "mUH29": "10.456",
+        "hLpZy": "30735"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2024/2025"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "2tNlz": "lr2Cc",
+        "P82eb": "5R5Ed",
+        "NY7DC": "9c9V4"
+      },
+      "values": {
+        "mUH29": "16.147",
+        "hLpZy": "47465"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2024/2025"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "2tNlz": "lr2Cc",
+        "P82eb": "5R5Ed",
+        "NY7DC": "o2onm"
+      },
+      "values": {
+        "mUH29": "22.176",
+        "hLpZy": "65185"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2024/2025"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "2tNlz": "lr2Cc",
+        "P82eb": "5R5Ed",
+        "NY7DC": "wBwZb"
+      },
+      "values": {
+        "mUH29": "29.107",
+        "hLpZy": "85561"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2024/2025"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "2tNlz": "lr2Cc",
+        "P82eb": "5R5Ed",
+        "NY7DC": "NONlD"
+      },
+      "values": {
+        "mUH29": "36.511",
+        "hLpZy": "107324"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2024/2025"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "2tNlz": "lr2Cc",
+        "P82eb": "5R5Ed",
+        "NY7DC": "PaPYe"
+      },
+      "values": {
+        "mUH29": "43.776",
+        "hLpZy": "128680"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2024/2025"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "2tNlz": "lr2Cc",
+        "P82eb": "5R5Ed",
+        "NY7DC": "262Pl"
+      },
+      "values": {
+        "mUH29": "50.705",
+        "hLpZy": "149048"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2024/2025"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "2tNlz": "lr2Cc",
+        "P82eb": "5R5Ed",
+        "NY7DC": "HTHHz"
+      },
+      "values": {
+        "mUH29": "57.129",
+        "hLpZy": "167931"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2024/2025"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "2tNlz": "lr2Cc",
+        "P82eb": "5R5Ed",
+        "NY7DC": "0h0dT"
+      },
+      "values": {
+        "mUH29": "63.028",
+        "hLpZy": "185269"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2024/2025"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "2tNlz": "lr2Cc",
+        "P82eb": "5R5Ed",
+        "NY7DC": "6G61r"
+      },
+      "values": {
+        "mUH29": "68.645",
+        "hLpZy": "201781"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2024/2025"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "2tNlz": "lr2Cc",
+        "P82eb": "5R5Ed",
+        "NY7DC": "L1LhW"
+      },
+      "values": {
+        "mUH29": "73.869",
+        "hLpZy": "217136"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2024/2025"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "2tNlz": "lr2Cc",
+        "P82eb": "5R5Ed",
+        "NY7DC": "iAix6"
+      },
+      "values": {
+        "mUH29": "78.484",
+        "hLpZy": "230703"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2024/2025"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "2tNlz": "lr2Cc",
+        "P82eb": "5R5Ed",
+        "NY7DC": "IpIAB"
+      },
+      "values": {
+        "mUH29": "82.482",
+        "hLpZy": "242455"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2024/2025"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "2tNlz": "lr2Cc",
+        "P82eb": "5R5Ed",
+        "NY7DC": "p9pHS"
+      },
+      "values": {
+        "mUH29": "85.785",
+        "hLpZy": "252164"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2024/2025"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "2tNlz": "lr2Cc",
+        "P82eb": "5R5Ed",
+        "NY7DC": "CpBBI"
+      },
+      "values": {
+        "mUH29": "z",
+        "hLpZy": "293949"
+      }
+    }
+  ]
+}

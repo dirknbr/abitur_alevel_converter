@@ -1,0 +1,395 @@
+{
+  "warnings": [],
+  "paging": {
+    "page": 1,
+    "pageSize": 1000,
+    "totalResults": 16,
+    "totalPages": 1
+  },
+  "results": [
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2025/2026"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "R1Rka": "437MU",
+        "bFEtT": "PaG1e",
+        "5Wedi": "S4E4V",
+        "e89uS": "eLgSu",
+        "yrhaB": "U87yR",
+        "DYbQe": "o2CQm"
+      },
+      "values": {
+        "kaJ4h": "9.8277",
+        "XH67f": "9.8277",
+        "u97Po": "80864",
+        "zvQXF": "80864"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2025/2026"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "R1Rka": "437MU",
+        "bFEtT": "PaG1e",
+        "5Wedi": "S4E4V",
+        "e89uS": "eLgSu",
+        "yrhaB": "U87yR",
+        "DYbQe": "wBkdb"
+      },
+      "values": {
+        "kaJ4h": "28.7881",
+        "XH67f": "18.9603",
+        "u97Po": "156008",
+        "zvQXF": "236872"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2025/2026"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "R1Rka": "437MU",
+        "bFEtT": "PaG1e",
+        "5Wedi": "S4E4V",
+        "e89uS": "eLgSu",
+        "yrhaB": "U87yR",
+        "DYbQe": "9cBt4"
+      },
+      "values": {
+        "kaJ4h": "56.0443",
+        "XH67f": "27.2563",
+        "u97Po": "224268",
+        "zvQXF": "461140"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2025/2026"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "R1Rka": "437MU",
+        "bFEtT": "PaG1e",
+        "5Wedi": "S4E4V",
+        "e89uS": "eLgSu",
+        "yrhaB": "U87yR",
+        "DYbQe": "dkq60"
+      },
+      "values": {
+        "kaJ4h": "78.4742",
+        "XH67f": "22.4299",
+        "u97Po": "184556",
+        "zvQXF": "645696"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2025/2026"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "R1Rka": "437MU",
+        "bFEtT": "PaG1e",
+        "5Wedi": "S4E4V",
+        "e89uS": "eLgSu",
+        "yrhaB": "U87yR",
+        "DYbQe": "Ov3hC"
+      },
+      "values": {
+        "kaJ4h": "91.5845",
+        "XH67f": "13.1103",
+        "u97Po": "107873",
+        "zvQXF": "753569"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2025/2026"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "R1Rka": "437MU",
+        "bFEtT": "PaG1e",
+        "5Wedi": "S4E4V",
+        "e89uS": "eLgSu",
+        "yrhaB": "U87yR",
+        "DYbQe": "7Vx2X"
+      },
+      "values": {
+        "kaJ4h": "97.4842",
+        "XH67f": "5.8998",
+        "u97Po": "48544",
+        "zvQXF": "802113"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2025/2026"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "R1Rka": "437MU",
+        "bFEtT": "PaG1e",
+        "5Wedi": "S4E4V",
+        "e89uS": "eLgSu",
+        "yrhaB": "U87yR",
+        "DYbQe": "IpZ2B"
+      },
+      "values": {
+        "kaJ4h": "z",
+        "XH67f": "z",
+        "u97Po": "18604",
+        "zvQXF": "z"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2025/2026"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "R1Rka": "437MU",
+        "bFEtT": "PaG1e",
+        "5Wedi": "S4E4V",
+        "e89uS": "eLgSu",
+        "yrhaB": "U87yR",
+        "DYbQe": "p9wiS"
+      },
+      "values": {
+        "kaJ4h": "z",
+        "XH67f": "z",
+        "u97Po": "822813",
+        "zvQXF": "z"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2024/2025"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "R1Rka": "437MU",
+        "bFEtT": "PaG1e",
+        "5Wedi": "S4E4V",
+        "e89uS": "eLgSu",
+        "yrhaB": "U87yR",
+        "DYbQe": "o2CQm"
+      },
+      "values": {
+        "kaJ4h": "9.8801",
+        "XH67f": "9.8801",
+        "u97Po": "79269",
+        "zvQXF": "79269"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2024/2025"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "R1Rka": "437MU",
+        "bFEtT": "PaG1e",
+        "5Wedi": "S4E4V",
+        "e89uS": "eLgSu",
+        "yrhaB": "U87yR",
+        "DYbQe": "wBkdb"
+      },
+      "values": {
+        "kaJ4h": "28.9968",
+        "XH67f": "19.1167",
+        "u97Po": "153375",
+        "zvQXF": "232644"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2024/2025"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "R1Rka": "437MU",
+        "bFEtT": "PaG1e",
+        "5Wedi": "S4E4V",
+        "e89uS": "eLgSu",
+        "yrhaB": "U87yR",
+        "DYbQe": "9cBt4"
+      },
+      "values": {
+        "kaJ4h": "55.7318",
+        "XH67f": "26.7351",
+        "u97Po": "214498",
+        "zvQXF": "447142"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2024/2025"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "R1Rka": "437MU",
+        "bFEtT": "PaG1e",
+        "5Wedi": "S4E4V",
+        "e89uS": "eLgSu",
+        "yrhaB": "U87yR",
+        "DYbQe": "dkq60"
+      },
+      "values": {
+        "kaJ4h": "78.1942",
+        "XH67f": "22.4624",
+        "u97Po": "180218",
+        "zvQXF": "627360"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2024/2025"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "R1Rka": "437MU",
+        "bFEtT": "PaG1e",
+        "5Wedi": "S4E4V",
+        "e89uS": "eLgSu",
+        "yrhaB": "U87yR",
+        "DYbQe": "Ov3hC"
+      },
+      "values": {
+        "kaJ4h": "91.4516",
+        "XH67f": "13.2573",
+        "u97Po": "106365",
+        "zvQXF": "733725"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2024/2025"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "R1Rka": "437MU",
+        "bFEtT": "PaG1e",
+        "5Wedi": "S4E4V",
+        "e89uS": "eLgSu",
+        "yrhaB": "U87yR",
+        "DYbQe": "7Vx2X"
+      },
+      "values": {
+        "kaJ4h": "97.4769",
+        "XH67f": "6.0254",
+        "u97Po": "48342",
+        "zvQXF": "782067"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2024/2025"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "R1Rka": "437MU",
+        "bFEtT": "PaG1e",
+        "5Wedi": "S4E4V",
+        "e89uS": "eLgSu",
+        "yrhaB": "U87yR",
+        "DYbQe": "IpZ2B"
+      },
+      "values": {
+        "kaJ4h": "z",
+        "XH67f": "z",
+        "u97Po": "18457",
+        "zvQXF": "z"
+      }
+    },
+    {
+      "timePeriod": {
+        "code": "AY",
+        "period": "2024/2025"
+      },
+      "geographicLevel": "NAT",
+      "locations": {
+        "NAT": "dP0Zw"
+      },
+      "filters": {
+        "R1Rka": "437MU",
+        "bFEtT": "PaG1e",
+        "5Wedi": "S4E4V",
+        "e89uS": "eLgSu",
+        "yrhaB": "U87yR",
+        "DYbQe": "p9wiS"
+      },
+      "values": {
+        "kaJ4h": "z",
+        "XH67f": "z",
+        "u97Po": "802310",
+        "zvQXF": "z"
+      }
+    }
+  ]
+}
